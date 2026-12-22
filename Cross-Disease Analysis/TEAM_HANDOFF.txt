@@ -1,0 +1,47 @@
+CROSS-DISEASE DEG ANALYSIS — TEAM HANDOFF
+
+Reference criteria:
+Adjusted p-value < 0.05 AND |log2FC| > 1.
+
+Assigned Phase II tasks:
+1. Cross-disease DEG comparison
+2. Shared gene identification
+3. Venn diagrams and overlap analysis
+
+RESULTS
+Breast Cancer: 0 significant DEGs
+Melanoma Pre vs EDT: 0
+Melanoma Pre vs Prog: 0
+Lung 462: 4,266
+Lung 465: 4,057
+Lung 468: 1,970
+Lung 471: 236
+Rheumatoid Arthritis: 8,110
+Alzheimer's: 1 (EDA2R)
+Parkinson's: 0
+
+OVERLAP
+All 6 disease-level sets: 0 shared genes.
+Cancer vs Autoimmune: 1,678 shared genes.
+Cancer vs Neurological: 1 shared gene (EDA2R).
+Autoimmune vs Neurological: 0.
+All 4 Lung Cancer contrasts: 71 shared genes.
+
+IMPORTANT INTERPRETATION
+The 6-disease intersection is zero under the reference-paper cutoff. Do not relax the cutoff merely to obtain shared genes.
+The Lung Cancer dataset contains four treatment contrasts; it is represented here as a union for category-level comparison, while the four contrasts are also analyzed separately.
+The supplied datasets use mixed platforms/identifier systems. Final biological claims should use harmonized gene symbols/IDs and retain direction (up/down) rather than treating every overlap as concordant dysregulation.
+
+FILES
+Cross_Disease_DEG_Analysis.xlsx
+Cross_disease_category_Venn.png
+Venn_RA_vs_Lung_462.png
+Venn_RA_vs_Lung_465.png
+Venn_RA_vs_Lung_468.png
+Venn_RA_vs_Lung_471.png
+Final_shared_gene_summary.csv
+Lung_pairwise_overlap.csv
+Cancer_Neurological_shared_genes.csv
+RA_Lung_shared_directional_genes.csv
+DEG_counts_summary.png
+Lung_contrast_overlap_matrix.png
